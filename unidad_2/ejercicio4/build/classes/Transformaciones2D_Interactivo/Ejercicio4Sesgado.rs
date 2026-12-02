@@ -1,0 +1,2 @@
+transformaciones2d.ejercicio4.Ejercicio4Sesgado$1
+transformaciones2d.ejercicio4.Ejercicio4Sesgado
